@@ -1,0 +1,3195 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '1730450657964536');
+    fbq('track', 'PageView');
+  </script>
+
+  <noscript>
+    <img height="1" width="1" alt="" style="display:none"
+      src="https://www.facebook.com/tr?id=1730450657964536&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <title>SLIMAX Powder</title>
+
+  <!-- ✅ Optimized Fonts -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Halant:wght@400;600&display=swap" as="style"
+    onload="this.rel='stylesheet'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Halant:wght@400;600&display=swap" rel="stylesheet">
+  </noscript>
+
+  <style>
+    /* ✅ ROOT THEME — Ayurvedic Emerald Jade + Deep Forest + Saffron CTA */
+    :root {
+      --primary: #26a679;      /* fresh herbal emerald — section fills, icons, accents */
+      --primary-dark: #147a57; /* deep jade — header gradient, text highlights */
+      --primary-soft: #ccf2e3; /* soft mint — subtle pills / fills */
+      --mint-tint: #eefaf5;    /* lightest mint — gentle section wash */
+      --secondary: #072e22;    /* deep forest green — dark sections & headings */
+      --white: #fff;
+      --black: #000;
+      --ink: #0a241b;          /* dark forest ink — body text */
+      --glass: rgba(38, 166, 121, 0.25);
+      /* Accent = "buy now" only. Vibrant saffron-orange reserved for order actions. */
+      --accent: #e65100;
+      --accent-hi: #ff7024;
+      --cream: #f4fbf8;
+    }
+
+    /* GLOBAL */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Halant', 'Source Sans 3', serif;
+      background-color: #ffffff;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: clip;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .bar {
+      max-width: 450px;
+      width: 100%;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      background: linear-gradient(135deg, var(--primary-dark), var(--secondary));
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* LIGHT SWEEP EFFECT */
+    .bar::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -50%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+      transition: 0.6s;
+    }
+
+    .bar:hover::before {
+      left: 120%;
+    }
+
+    /* LOGO */
+    .logo {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 2px;
+      position: relative;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    /* underline */
+    .logo::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0%;
+      height: 2px;
+      background: var(--white);
+      border-radius: 10px;
+      transition: 0.35s ease;
+    }
+
+    /* glow dot */
+    .logo::before {
+      content: "";
+      position: absolute;
+      right: -10px;
+      top: 6px;
+      width: 6px;
+      height: 6px;
+      background: var(--white);
+      border-radius: 50%;
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+
+    /* HOVER */
+    .logo:hover {
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .logo:hover::after {
+      width: 100%;
+    }
+
+    .logo:hover::before {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+
+    /* BUTTON — nav "buy" action */
+    .button {
+      padding: 8px 16px;
+      background: var(--accent);
+      color: var(--white);
+      border-radius: 30px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 22px;
+      box-shadow: 0 4px 12px rgba(230, 81, 0, .35);
+      transition: 0.3s ease;
+    }
+
+    /* BUTTON HOVER */
+    .button:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 8px 18px rgba(230, 81, 0, .5);
+    }
+
+    /* BUTTON */
+    .btn {
+      padding: 16px 40px;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: 12px;
+      border: none;
+      background: var(--secondary);
+      cursor: pointer;
+      margin: 10px auto;
+      display: block;
+      width: 55%;
+      position: relative;
+      overflow: hidden;
+      color: var(--white);
+    }
+
+    .btn::before {
+      content: "";
+      position: absolute;
+      width: 30%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.3);
+      top: 0;
+      left: -40%;
+      transform: skewX(-20deg);
+    }
+
+    .btn:hover::before {
+      left: 120%;
+      transition: 1.5s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 430px) {
+      .btn {
+        width: 50% !important;
+        font-size: 15px !important;
+        margin: 10px auto !important;
+      }
+    }
+
+    /* SECTION BASE */
+    .sec {
+      width: 100%;
+      max-width: 450px;
+      background: var(--primary);
+      color: var(--white);
+      border-bottom: 2px solid white;
+    }
+
+    .images {
+      max-width: 450px;
+      width: 100%;
+      align-items: center;
+      padding: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 430px) {
+      .logo {
+        font-size: 26px;
+      }
+
+      .cta-btn {
+        font-size: 13px;
+        padding: 8px 12px;
+      }
+    }
+
+    .alert-dot {
+      height: 10px;
+      width: 10px;
+      background-color: var(--white);
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 8px;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      100% {
+        opacity: 0;
+        transform: scale(2);
+      }
+    }
+
+    /* section-2 */
+    .section-product {
+      background: var(--secondary);
+      padding: 16px 20px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      contain: layout style paint;
+      user-select: text;
+    }
+
+    .section-product::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 50% at 50% 55%, rgba(38, 166, 121, .16), transparent 70%);
+      pointer-events: none;
+    }
+
+    .product-img-wrap {
+      width: 280px;
+      height: 280px;
+      margin: 0 auto 26px;
+      position: relative;
+      animation: float 4s ease infinite;
+    }
+
+    .product-img {
+      width: 280px;
+      height: 280px;
+      border-radius: 18px;
+      border: 2px solid rgba(38, 166, 121, .45);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .35), 0 0 42px rgba(38, 166, 121, .24);
+      object-fit: cover;
+      display: block;
+      user-select: auto;
+      -webkit-user-drag: auto;
+    }
+
+    .product-ring {
+      position: absolute;
+      inset: -10px;
+      border-radius: 24px;
+      border: 1.5px solid rgba(38, 166, 121, .28);
+      pointer-events: none;
+    }
+
+    .product-name {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: -16px;
+    }
+
+    .product-tagline {
+      font-size: 18px;
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .product-badges {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .pbadge {
+      background: rgba(38, 166, 121, .14);
+      border: 1px solid rgba(38, 166, 121, .35);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--white);
+      padding: 5px 10px;
+      border-radius: 10px;
+      transition: background .3s, transform .3s;
+    }
+
+    .pbadge:hover {
+      background: rgba(38, 166, 121, .28);
+      transform: scale(1.06);
+    }
+
+    /* section-3 */
+    .section-how {
+      background: var(--secondary);
+      padding: 24px 18px 28px;
+      contain: layout style paint;
+    }
+
+    .sec-title {
+      color: var(--primary);
+      font-size: 32px;
+      text-align: center;
+      margin-bottom: -20px;
+    }
+
+    .steps-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .step {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      padding: 14px;
+      position: relative;
+      background: linear-gradient(145deg, rgba(255, 255, 255, .06), rgba(38, 166, 121, .08));
+      border: 1px solid rgba(38, 166, 121, .32);
+      border-radius: 18px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, .24);
+      transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+    }
+
+    .step:hover {
+      transform: translateY(-3px);
+      border-color: rgba(38, 166, 121, .65);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, .32);
+    }
+
+    .step:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .step:nth-child(even) .step-num {
+      left: auto;
+      right: -8px;
+    }
+
+    .step-media {
+      position: relative;
+      width: 132px;
+      height: 132px;
+      flex-shrink: 0;
+    }
+
+    .step-num {
+      position: absolute;
+      top: -8px;
+      left: -8px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid var(--secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 14px;
+      color: var(--white);
+      box-shadow: 0 4px 12px rgba(38, 166, 121, .5);
+      z-index: 2;
+      transition: transform .3s ease;
+    }
+
+    .step:hover .step-num {
+      transform: scale(1.1);
+    }
+
+    .step-icon-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      object-fit: cover;
+      display: block;
+      border: 2px solid rgba(38, 166, 121, .4);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, .28);
+      transition: transform .35s ease;
+    }
+
+    .step:hover .step-icon-img {
+      transform: scale(1.04);
+    }
+
+    .step-body {
+      flex: 1;
+      text-align: left;
+    }
+
+    .step-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+      line-height: 1.25;
+    }
+
+    .step-desc {
+      font-size: 16px;
+      color: rgba(255, 255, 255, .92);
+      line-height: 1.5;
+    }
+
+    /* section-4 */
+    .pain-wrapper {
+      width: 100%;
+      max-width: 450px;
+      padding: 28px 16px 32px;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .pain-title {
+      text-align: center;
+      padding: 0 12px;
+      margin-bottom: 22px;
+    }
+
+    .pain-title h2 {
+      color: var(--secondary);
+      font-size: 32px;
+      margin: 0;
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .item-stack {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .item-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 12px 12px 16px;
+      background: #f8fffc;
+      border: 1.5px solid rgba(7, 46, 34, 0.14);
+      border-radius: 18px;
+      box-shadow: 0 10px 24px rgba(7, 46, 34, 0.16);
+      transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    /* Hover Effect */
+    .item-row:hover {
+      background: var(--secondary);
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.35);
+      box-shadow: 0 16px 32px rgba(7, 46, 34, 0.34);
+    }
+
+    .item-img {
+      width: 100%;
+      height: 124px;
+      border-radius: 12px;
+      overflow: hidden;
+      flex-shrink: 0;
+      margin-bottom: 12px;
+      border: 1.5px solid rgba(38, 166, 121, 0.25);
+      transition: border-color 0.3s ease;
+    }
+
+    .item-row:hover .item-img {
+      border-color: var(--primary);
+    }
+
+    .item-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .item-row:hover .item-img img {
+      transform: scale(1.06);
+    }
+
+    .item-content {
+      margin-left: 0;
+    }
+
+    .item-content p {
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.4;
+      margin: 0;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .item-content p span {
+      display: inline-block;
+      color: var(--secondary);
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 4px;
+      transition: color 0.3s ease;
+    }
+
+    .item-row:hover .item-content p {
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .item-row:hover .item-content p span {
+      color: var(--primary);
+    }
+
+    /* section-7 */
+    .section-compare {
+      background: var(--secondary);
+      padding: 24px 16px 28px;
+      contain: layout style paint;
+    }
+
+    .section-compare .sec-title {
+      margin-bottom: 18px;
+    }
+
+    .compare-table {
+      margin-top: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, .04);
+      border: 1.5px solid rgba(38, 166, 121, .35);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, .28);
+    }
+
+    .compare-header {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr 1fr;
+      align-items: center;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      padding: 14px 6px;
+    }
+
+    .compare-col-head {
+      text-align: center;
+      font-size: 17px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .02em;
+      line-height: 1.25;
+      padding: 0 6px;
+    }
+
+    .compare-col-head.gold {
+      color: var(--secondary);
+      font-weight: 900;
+    }
+
+    .compare-col-head.grey {
+      color: #fff;
+    }
+
+    .compare-row {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr 1fr;
+      align-items: stretch;
+      border-top: 1px solid rgba(255, 255, 255, .08);
+      transition: background .25s ease;
+    }
+
+    .compare-row:nth-child(even) {
+      background: rgba(255, 255, 255, .02);
+    }
+
+    .compare-row:hover {
+      background: rgba(38, 166, 121, .09);
+    }
+
+    .compare-cell {
+      padding: 12px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 15px;
+      color: rgba(255, 255, 255, .75);
+      border-right: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .compare-cell:last-child {
+      border-right: none;
+    }
+
+    .compare-cell.feature {
+      justify-content: flex-start;
+      text-align: left;
+      padding: 12px 10px 12px 14px;
+      color: #fff;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .compare-cell .tick,
+    .compare-cell .cross {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 14px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .compare-cell .tick {
+      background: rgba(38, 166, 121, .22);
+      color: #4ade80;
+      border: 1px solid rgba(74, 222, 128, .45);
+    }
+
+    .compare-cell .cross {
+      background: rgba(255, 107, 107, .18);
+      color: #ff7b7b;
+      border: 1px solid rgba(255, 107, 107, .4);
+    }
+
+    .compare-cell.gold-col {
+      background: rgba(38, 166, 121, .14);
+    }
+
+    /* section-8 */
+    .usage-section {
+      width: 100%;
+      max-width: 450px;
+    }
+
+    /* Header */
+    .title-area {
+      padding: 26px 16px 0;
+      margin-bottom: 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .title-area h2 {
+      font-size: 32px;
+      color: var(--secondary);
+      line-height: 1.2;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    /* Portal Item */
+    .portal-item {
+      display: flex;
+      align-items: center;
+      margin: 0 16px 14px;
+      padding: 14px 16px;
+      background: #f8fffc;
+      border: 1.5px solid rgba(7, 46, 34, 0.14);
+      border-radius: 18px;
+      box-shadow: 0 10px 24px rgba(7, 46, 34, 0.16);
+      position: relative;
+      transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .portal-item:last-of-type {
+      margin-bottom: 28px;
+    }
+
+    /* Number Box */
+    .portal-num {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, var(--secondary), #0d4b37);
+      border: 2px solid rgba(38, 166, 121, 0.35);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 900;
+      color: white;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(7, 46, 34, 0.25);
+      transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+      position: relative;
+    }
+
+    /* Content */
+    .portal-content {
+      padding-left: 16px;
+    }
+
+    .portal-content h4 {
+      color: var(--secondary);
+      font-size: 19px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      font-weight: 800;
+      transition: color 0.3s ease;
+    }
+
+    .portal-content p {
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.45;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .portal-content p b {
+      color: var(--secondary);
+      text-decoration: underline;
+      text-decoration-color: var(--primary);
+      text-underline-offset: 4px;
+      transition: color 0.3s ease;
+    }
+
+    /* Hover */
+    .portal-item:hover {
+      transform: translateY(-3px);
+      background: var(--secondary);
+      border-color: rgba(255, 255, 255, 0.35);
+      box-shadow: 0 16px 32px rgba(7, 46, 34, 0.34);
+    }
+
+    .portal-item:hover .portal-num {
+      background: var(--primary);
+      border-color: #fff;
+      color: var(--secondary);
+      transform: scale(1.06);
+    }
+
+    .portal-item:hover .portal-content h4,
+    .portal-item:hover .portal-content p b {
+      color: var(--primary);
+    }
+
+    .portal-item:hover .portal-content p {
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .portal-item:hover .portal-num::after {
+      opacity: 1;
+    }
+
+    @keyframes pulse {
+      0% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.2);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* section-10 */
+    .ofr-sec {
+      background: radial-gradient(circle at 50% 18%, rgba(38, 166, 121, .16), transparent 65%), var(--secondary);
+      padding: 28px 18px 32px;
+      position: relative;
+      overflow: hidden;
+      max-width: 450px;
+      width: 100%;
+    }
+
+    .ofr-sec::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--primary);
+    }
+
+    .ofr-title {
+      color: var(--primary);
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .ofr-discount-wrap {
+      text-align: center;
+      margin: 0;
+    }
+
+    .ofr-discount-badge {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, var(--primary), #8ce5c4);
+      color: var(--secondary);
+      font-weight: 900;
+      font-size: 22px;
+      padding: 10px 26px;
+      border-radius: 50px;
+      box-shadow: 0 8px 24px rgba(38, 166, 121, .4), inset 0 1px 0 rgba(255, 255, 255, .6);
+      letter-spacing: .4px;
+      animation: pulse 2s infinite;
+      border: 1.5px solid rgba(255, 255, 255, .5);
+    }
+
+    .ofr-discount-badge .ofr-tag-icon {
+      font-size: 22px;
+    }
+
+    .ofr-discount-badge .ofr-tag-sub {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--secondary);
+      opacity: .85;
+      letter-spacing: 1px;
+    }
+
+    .ofr-count-wrap {
+      background: rgba(255, 255, 255, .05);
+      border: 1px solid rgba(38, 166, 121, .35);
+      border-radius: 18px;
+      padding: 16px 14px;
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .ofr-count-label {
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .ofr-count-label i {
+      color: var(--primary);
+    }
+
+    .ofr-count {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .ofr-block {
+      background: rgba(38, 166, 121, .14);
+      border: 1px solid rgba(38, 166, 121, .35);
+      border-radius: 12px;
+      padding: 10px 14px;
+      text-align: center;
+      min-width: 68px;
+      transition: transform .25s ease, background .25s ease;
+    }
+
+    .ofr-num {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: block;
+      line-height: 1.1;
+    }
+
+    .ofr-lbl {
+      color: rgba(255, 255, 255, .9);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .ofr-img-box {
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .ofr-img-box img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      border-radius: 18px;
+      padding: 8px;
+      background: rgba(255, 255, 255, .04);
+      border: 1.5px solid rgba(38, 166, 121, .35);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, .38);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .ofr-img-box img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, .5);
+    }
+
+    .ofr-perks {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 18px 0;
+    }
+
+    .ofr-perk {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, .06);
+      padding: 14px 10px;
+      text-align: center;
+      color: #fff;
+      font-size: 15px;
+      border-radius: 16px;
+      border: 1px solid rgba(38, 166, 121, .35);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, .2);
+      font-weight: 600;
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+
+    .ofr-perk .ofr-icon-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(38, 166, 121, .4);
+      transition: transform .25s ease;
+    }
+
+    .ofr-perk .ofr-icon-circle i {
+      font-size: 18px;
+      color: var(--secondary);
+    }
+
+    .ofr-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: linear-gradient(135deg, var(--accent-hi), var(--accent));
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: 800;
+      padding: 16px 20px;
+      border-radius: 50px;
+      text-align: center;
+      border: none;
+      box-shadow: 0 8px 24px rgba(230, 81, 0, .48);
+      transition: transform .25s ease, box-shadow .25s ease;
+      animation: pulse 2s infinite;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+
+    .ofr-btn i {
+      font-size: 1.15rem;
+    }
+
+    .ofr-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(230, 81, 0, .65);
+      animation: none;
+    }
+
+    .ofr-sub {
+      text-align: center;
+      font-size: 14px;
+      color: rgba(255, 255, 255, .88);
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .ofr-sub i {
+      color: var(--primary);
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.03);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    .ofr-block:hover {
+      background: rgba(38, 166, 121, .22);
+      transform: translateY(-2px);
+    }
+
+    .ofr-perk:hover {
+      background: rgba(38, 166, 121, .14);
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .ofr-perk:hover .ofr-icon-circle {
+      transform: scale(1.08);
+    }
+
+    /* section-11 — ORDER FORM */
+    .order-band {
+      background: linear-gradient(165deg, #052219 0%, var(--secondary) 100%) !important;
+      padding: 34px 16px 30px;
+      border-top: 4px solid var(--accent);
+    }
+
+    .form-box {
+      max-width: 450px;
+      width: 100%;
+      background: var(--cream);
+      border: 2px solid var(--accent);
+      border-radius: 20px;
+      padding: 30px 22px 24px;
+      color: var(--secondary);
+      position: relative;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, .45);
+    }
+
+    .form-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      background: var(--accent);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .5px;
+      padding: 6px 18px;
+      border-radius: 30px;
+      box-shadow: 0 6px 16px rgba(230, 81, 0, .5);
+    }
+
+    .form-box h2 {
+      font-size: 21px;
+      line-height: 1.35;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 14px;
+      color: var(--secondary);
+    }
+
+    .form-urgency {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(230, 81, 0, .09);
+      border: 1px dashed var(--accent);
+      border-radius: 10px;
+      padding: 8px 10px;
+      margin-bottom: 18px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent);
+      text-align: center;
+    }
+
+    .input-group {
+      margin-bottom: 14px;
+    }
+
+    .form-box label {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: block;
+      color: var(--secondary);
+    }
+
+    .form-box input,
+    .form-box textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1.5px solid #bfe8d8;
+      background: var(--white);
+      outline: none;
+      font-size: 16px;
+      font-family: inherit;
+      color: #222;
+      transition: border-color .2s, box-shadow .2s;
+    }
+
+    .form-box textarea {
+      resize: vertical;
+    }
+
+    .form-box input:focus,
+    .form-box textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(230, 81, 0, .15);
+    }
+
+    .price-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: rgba(7, 46, 34, .06);
+      border: 1.5px dashed var(--secondary);
+      border-radius: 12px;
+      padding: 12px 10px;
+      margin: 18px 0 14px;
+    }
+
+    .price-strike {
+      font-size: 16px;
+      font-weight: 600;
+      color: #9a9a9a;
+      text-decoration: line-through;
+    }
+
+    .price-final {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--secondary);
+      line-height: 1;
+    }
+
+    .price-save {
+      background: var(--accent);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 20px;
+    }
+
+    .btn-cta {
+      width: 100%;
+      padding: 16px;
+      font-size: 18px;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--accent-hi), var(--accent));
+      color: var(--white);
+      border: none;
+      border-radius: 12px;
+      margin-top: 4px;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(230, 81, 0, .4);
+      animation: ctaPulse 2s infinite;
+      transition: transform .2s;
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      animation: none;
+    }
+
+    .form-trust {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      margin-top: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #3e6b5c;
+    }
+
+    @keyframes ctaPulse {
+      0% {
+        box-shadow: 0 8px 22px rgba(230, 81, 0, .4), 0 0 0 0 rgba(230, 81, 0, .5);
+      }
+
+      70% {
+        box-shadow: 0 8px 22px rgba(230, 81, 0, .4), 0 0 0 16px rgba(230, 81, 0, 0);
+      }
+
+      100% {
+        box-shadow: 0 8px 22px rgba(230, 81, 0, .4), 0 0 0 0 rgba(230, 81, 0, 0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .order-band {
+        padding: 30px 12px 26px;
+      }
+
+      .form-box {
+        padding: 28px 16px 22px;
+      }
+
+      .form-box h2 {
+        font-size: 18px;
+        text-align: center;
+      }
+
+      .form-box label {
+        font-size: 13.5px;
+      }
+
+      .form-box input,
+      .form-box textarea {
+        font-size: 15px;
+        padding: 11px;
+        border-radius: 8px;
+      }
+
+      .price-final {
+        font-size: 24px;
+      }
+
+      .btn-cta {
+        font-size: 16px;
+        padding: 14px;
+        border-radius: 10px;
+      }
+
+      .form-trust {
+        font-size: 11px;
+      }
+    }
+
+    /* section-12 */
+    .usage-section {
+      width: 100%;
+      max-width: 450px;
+      position: relative;
+    }
+
+    /* Header */
+    .header-box {
+      text-align: center;
+      padding: 26px 16px 0;
+      margin-bottom: 20px;
+    }
+
+    .header-box h2 {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--secondary);
+      text-transform: uppercase;
+      margin-top: 0;
+    }
+
+    /* Guarantee Cards Grid */
+    .timeline-path {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      padding: 0 16px;
+    }
+
+    .timeline-path::before,
+    .step-node {
+      display: none;
+    }
+
+    /* Step */
+    .step-item {
+      display: flex;
+      align-items: stretch;
+      margin-bottom: 0;
+      position: relative;
+    }
+
+    /* Card */
+    .card-body {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 16px 12px;
+      background: var(--secondary);
+      border-radius: 18px;
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 10px 24px rgba(7, 46, 34, 0.24);
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      margin-left: 0;
+    }
+
+    .img-container {
+      width: 82px;
+      height: 82px;
+      border-radius: 16px;
+      overflow: hidden;
+      flex-shrink: 0;
+      margin-right: 0;
+      margin-bottom: 12px;
+      border: 2px solid rgba(38, 166, 121, 0.45);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .img-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Text */
+    .text-content p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 15px;
+      line-height: 1.4;
+      font-weight: 500;
+    }
+
+    .text-content p b {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    /* Hover */
+    .step-item:hover .card-body {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.45);
+      box-shadow: 0 14px 30px rgba(7, 46, 34, 0.36);
+    }
+
+    /* Footer */
+    .pro-tip {
+      margin: 16px 16px 26px;
+      background: rgba(7, 46, 34, 0.12);
+      border: 1.5px solid rgba(7, 46, 34, 0.35);
+      padding: 12px 16px;
+      border-radius: 14px;
+      text-align: center;
+      color: var(--secondary);
+      font-weight: 800;
+      font-size: 16px;
+    }
+
+    /* section-13 */
+    .wrapper {
+      width: 100%;
+      max-width: 450px;
+      margin: 0 auto;
+      padding: 26px 16px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-sizing: border-box;
+    }
+
+    .main-title {
+      text-align: center;
+      font-size: 32px;
+      color: var(--secondary);
+      font-weight: 800;
+      margin: 0 0 8px;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    /* Testimonial Card */
+    .split-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+      background: #f8fffc;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(7, 46, 34, 0.14);
+      border: 1.5px solid rgba(7, 46, 34, 0.14);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .split-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--secondary);
+      box-shadow: 0 12px 26px rgba(7, 46, 34, 0.22);
+    }
+
+    /* Short Circle Avatar */
+    .image-side {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 2.5px solid var(--primary);
+      box-shadow: 0 4px 12px rgba(38, 166, 121, 0.25);
+      position: relative;
+    }
+
+    .image-side img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Content Side */
+    .content-side {
+      flex: 1;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: left;
+      position: relative;
+    }
+
+    .stars {
+      color: var(--accent);
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 4px;
+    }
+
+    .quote {
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .success-text {
+      color: var(--secondary);
+      font-weight: 800;
+    }
+
+    /* ─── section-14 FAQ ─── */
+    .faq-section {
+      background: var(--primary);
+    }
+
+    .faq-item {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      margin: 10px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      padding: 14px 16px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      font-size: 18px;
+      user-select: none;
+      color: var(--ink);
+      background-color: white;
+    }
+
+    .faq-q .arrow {
+      transition: transform .3s;
+      color: var(--secondary);
+    }
+
+    .faq-item.open .faq-q .arrow {
+      transform: rotate(180deg);
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s;
+      background: #f5fcf9;
+      font-size: .82rem;
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 0 16px;
+    }
+
+    .faq-item.open .faq-a {
+      max-height: 200px;
+      padding: 0 16px 14px;
+    }
+
+    /* ─── CTA BUTTON ─── */
+    .cta-btn {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, var(--accent-hi), var(--accent));
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.05rem;
+      padding: 16px;
+      border-radius: 40px;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(230, 81, 0, .45);
+    }
+
+    /* ─── DISCLAIMER ─── */
+    .disclaimer {
+      background: #f5f5f5;
+      border-top: 1px solid #e4e4e4;
+      padding: 16px 20px;
+      text-align: center;
+    }
+
+    .disclaimer p {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      justify-content: center;
+      max-width: 380px;
+      margin: 0 auto;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #6b6b6b;
+      text-align: left;
+    }
+
+    .disclaimer strong {
+      color: #4a4a4a;
+      font-weight: 700;
+    }
+
+    .disclaimer .disc-icon {
+      flex-shrink: 0;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* ─── FOOTER ─── */
+    .site-footer {
+      width: 100%;
+      max-width: 450px;
+      background: var(--secondary);
+      padding: 28px 24px 32px;
+      text-align: center;
+      padding-bottom: 90px;
+    }
+
+    .footer-logo {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    .footer-meta-disclaimer {
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, .75);
+      max-width: 340px;
+      margin: 0 auto 18px;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(38, 166, 121, .28);
+    }
+
+    .footer-link-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+      transition: color .25s ease;
+    }
+
+    .footer-link-btn:hover {
+      color: var(--white);
+    }
+
+    .footer-sep {
+      color: rgba(38, 166, 121, .45);
+      font-size: 13px;
+    }
+
+    .footer-copy {
+      margin-top: 18px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, .58);
+    }
+
+    /* ─── POLICY MODAL ─── */
+    .policy-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, .65);
+      backdrop-filter: blur(6px);
+      z-index: 10000;
+      padding: 16px;
+      display: none;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .policy-overlay.open {
+      display: flex;
+    }
+
+    .policy-modal {
+      width: 450px;
+      max-width: 100%;
+      max-height: 85vh;
+      margin: auto;
+      background: var(--white);
+      border: 1px solid var(--primary);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .5);
+    }
+
+    .policy-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--secondary);
+      flex-shrink: 0;
+    }
+
+    .policy-modal-head h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .policy-modal-close {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      background: var(--primary);
+      color: var(--secondary);
+      border: none;
+      border-radius: 50%;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .policy-modal-close:hover {
+      background: var(--white);
+    }
+
+    .policy-modal-body {
+      padding: 18px 16px 22px;
+      overflow-y: auto;
+      color: #333;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .policy-modal-body h4 {
+      margin: 16px 0 6px;
+      font-size: 15px;
+      color: var(--secondary);
+    }
+
+    .policy-modal-body ul {
+      padding-left: 20px;
+      margin: 6px 0;
+    }
+
+    .policy-modal-body li {
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 480px) {
+      .disclaimer p {
+        font-size: 12px;
+      }
+
+      .site-footer {
+        padding: 24px 18px 84px;
+      }
+
+      .footer-logo {
+        font-size: 22px;
+      }
+
+      .footer-meta-disclaimer {
+        font-size: 11.5px;
+      }
+
+      .footer-links {
+        gap: 8px;
+      }
+
+      .footer-link-btn {
+        font-size: 12.5px;
+      }
+
+      .footer-copy {
+        font-size: 11px;
+      }
+    }
+
+    /* ─── STICKY CTA ─── */
+    .sticky-cta {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 450px;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(38, 166, 121, .24), transparent 34%),
+        linear-gradient(135deg, #052118 0%, #072e22 58%, #041c14 100%);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      z-index: 999;
+      border-top: 1px solid rgba(255,255,255,.14);
+      box-shadow: 0 -10px 30px rgba(4, 28, 20, .3);
+      gap: 12px;
+      will-change: transform;
+      transition: transform .25s ease, opacity .25s ease;
+    }
+
+    .sticky-cta.is-hidden {
+      transform: translateX(-50%) translateY(110%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .sticky-price {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      color: #fff;
+    }
+
+    .sticky-price-top {
+      display: flex;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .sticky-offer-popup {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      background: #fff;
+      color: #072e22;
+      font-size: 12px !important;
+      line-height: 1;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.75);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, .20);
+      white-space: nowrap;
+      animation: stickyOfferPulse 2.2s ease-in-out infinite;
+    }
+
+    .sticky-price-amt {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      line-height: 1;
+    }
+
+    .sticky-price-amt .sticky-price-strike {
+      font-size: 13px !important;
+      font-weight: 700;
+      color: rgba(255,255,255,.55);
+      text-decoration: line-through;
+      text-decoration-thickness: 1.5px;
+    }
+
+    .sticky-price-amt strong {
+      font-size: 24px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -.4px;
+      text-shadow: 0 2px 10px rgba(0,0,0,.18);
+    }
+
+    .sticky-cta .cta-btn {
+      flex: 0 0 42%;
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: linear-gradient(135deg, #ff782b 0%, #e65100 52%, #c94300 100%);
+      color: #fff;
+      font-weight: 900;
+      font-size: 15px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      white-space: nowrap;
+      border: 1px solid rgba(255,255,255,.28);
+      box-shadow:
+        0 8px 20px rgba(230, 81, 0, .38),
+        inset 0 1px 0 rgba(255,255,255,.25);
+      transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+      text-align: center;
+      animation: stickyCtaGlow 2.2s ease-in-out infinite;
+    }
+
+    .sticky-cta .cta-btn .cta-arrow {
+      font-size: 18px;
+      line-height: 1;
+      transition: transform .2s ease;
+    }
+
+    .sticky-cta .cta-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+      box-shadow:
+        0 11px 26px rgba(230, 81, 0, .5),
+        inset 0 1px 0 rgba(255,255,255,.28);
+      animation: none;
+    }
+
+    .sticky-cta .cta-btn:hover .cta-arrow {
+      transform: translateX(3px);
+    }
+
+    @keyframes stickyOfferPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+
+    @keyframes stickyCtaGlow {
+      0%, 100% {
+        box-shadow:
+          0 8px 20px rgba(230, 81, 0, .38),
+          0 0 0 0 rgba(255, 120, 43, .22),
+          inset 0 1px 0 rgba(255,255,255,.25);
+      }
+      50% {
+        box-shadow:
+          0 10px 26px rgba(230, 81, 0, .48),
+          0 0 0 6px rgba(255, 120, 43, 0),
+          inset 0 1px 0 rgba(255,255,255,.25);
+      }
+    }
+
+    @media (max-width: 380px) {
+      .sticky-cta {
+        padding: 9px 10px;
+        gap: 8px;
+      }
+
+      .sticky-price {
+        gap: 4px;
+      }
+
+      .sticky-offer-popup {
+        font-size: 11px !important;
+        padding: 4px 8px;
+      }
+
+      .sticky-price-amt strong {
+        font-size: 21px;
+      }
+
+      .sticky-price-amt .sticky-price-strike {
+        font-size: 11px !important;
+      }
+
+      .sticky-cta .cta-btn {
+        flex-basis: 40%;
+        min-height: 44px;
+        font-size: 14px;
+        padding: 10px 10px;
+        border-radius: 12px;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* ─── SECTION COMMON ─── */
+    .section-tag {
+      color: var(--secondary);
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    .section-sub {
+      font-size: .88rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* ============================================
+       MOBILE OPTIMIZATION — max-width: 480px
+       ============================================ */
+    @media (max-width: 480px) {
+
+      /* --- NAV BAR --- */
+      .bar {
+        height: 58px;
+        padding: 0 14px;
+      }
+
+      .logo {
+        font-size: 24px;
+        letter-spacing: 1px;
+      }
+
+      .button {
+        font-size: 16px;
+        padding: 7px 13px;
+      }
+
+      /* --- SECTION-2 product --- */
+      .section-product {
+        padding: 12px 14px 18px;
+      }
+
+      .product-img-wrap {
+        width: 220px;
+        height: 220px;
+      }
+
+      .product-img {
+        width: 220px;
+        height: 220px;
+        border-radius: 14px;
+      }
+
+      .product-ring {
+        inset: -8px;
+        border-radius: 18px;
+      }
+
+      .product-name {
+        font-size: 18px;
+      }
+
+      .product-tagline {
+        font-size: 16px;
+      }
+
+      .product-tagline strong {
+        font-size: 22px;
+      }
+
+      .pbadge {
+        font-size: 14px;
+        padding: 4px 8px;
+      }
+
+      /* --- SECTION-3 how it works --- */
+      .section-how {
+        padding: 18px 14px 22px;
+      }
+
+      .sec-title {
+        font-size: 22px;
+      }
+
+      .step {
+        padding: 12px;
+        gap: 12px;
+      }
+
+      .step-media {
+        width: 110px;
+        height: 110px;
+      }
+
+      .step-num {
+        width: 26px;
+        height: 26px;
+        font-size: 12px;
+        top: -6px;
+        left: -6px;
+      }
+
+      .step:nth-child(even) .step-num {
+        left: auto;
+        right: -6px;
+      }
+
+      .step-title {
+        font-size: 17px;
+      }
+
+      .step-desc {
+        font-size: 14px;
+      }
+
+      /* --- SECTION-4 ingredients --- */
+      .pain-wrapper {
+        width: 100%;
+        padding: 22px 12px 26px;
+      }
+
+      .pain-title h2 {
+        font-size: 22px;
+      }
+
+      .item-stack {
+        gap: 10px;
+      }
+
+      .item-row {
+        padding: 10px 10px 14px;
+        border-radius: 14px;
+      }
+
+      .item-img {
+        width: 100%;
+        height: 105px;
+        margin-bottom: 10px;
+      }
+
+      .item-content {
+        margin-left: 0;
+      }
+
+      .item-content p {
+        font-size: 14px;
+      }
+
+      .item-content p span {
+        font-size: 16px;
+      }
+
+      /* --- SECTION-7 compare --- */
+      .section-compare {
+        padding: 18px 12px 22px;
+      }
+
+      .compare-col-head {
+        font-size: 14px;
+        padding: 0 4px;
+        letter-spacing: 0;
+      }
+
+      .compare-cell {
+        font-size: 13px;
+        padding: 10px 4px;
+      }
+
+      .compare-cell.feature {
+        font-size: 13px;
+        padding: 10px 6px 10px 10px;
+      }
+
+      .compare-cell .tick,
+      .compare-cell .cross {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+      }
+
+      /* --- SECTION-8 how to use --- */
+      .title-area {
+        padding: 22px 12px 0;
+        margin-bottom: 16px;
+      }
+
+      .title-area h2 {
+        font-size: 22px;
+        margin-top: 0;
+      }
+
+      .portal-num {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+        border-radius: 12px;
+      }
+
+      .portal-content {
+        padding-left: 12px;
+      }
+
+      .portal-content h4 {
+        font-size: 16px;
+      }
+
+      .portal-content p {
+        font-size: 15px;
+      }
+
+      .portal-item {
+        margin: 0 12px 12px;
+        padding: 12px 14px;
+        border-radius: 14px;
+      }
+
+      .portal-item:last-of-type {
+        margin-bottom: 22px;
+      }
+
+      /* --- SECTION-10 offer --- */
+      .ofr-sec {
+        padding: 22px 14px 26px;
+      }
+
+      .ofr-title {
+        font-size: 22px;
+      }
+
+      .ofr-count-label {
+        font-size: 14px;
+      }
+
+      .ofr-block {
+        min-width: 58px;
+        padding: 8px 10px;
+      }
+
+      .ofr-num {
+        font-size: 1.35rem;
+      }
+
+      .ofr-lbl {
+        font-size: 12px;
+      }
+
+      .ofr-perk {
+        font-size: 13px;
+        padding: 12px 8px;
+      }
+
+      .ofr-btn {
+        font-size: 15px;
+        padding: 14px 16px;
+      }
+
+      .ofr-sub {
+        font-size: 13px;
+      }
+
+      /* --- SECTION-12 guarantee --- */
+      .header-box {
+        padding: 22px 12px 0;
+        margin-bottom: 16px;
+      }
+
+      .header-box h2 {
+        font-size: 22px;
+        margin-top: 0;
+      }
+
+      .timeline-path {
+        gap: 10px;
+        padding: 0 12px;
+      }
+
+      .text-content p {
+        font-size: 14px;
+      }
+
+      .img-container {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 10px;
+      }
+
+      .card-body {
+        padding: 14px 10px;
+        margin-left: 0;
+        border-radius: 14px;
+      }
+
+      .pro-tip {
+        font-size: 14px;
+        margin: 14px 12px 22px;
+      }
+
+      /* --- SECTION-13 testimonials --- */
+      .wrapper {
+        width: 100%;
+        padding: 22px 12px 26px;
+        gap: 10px;
+      }
+
+      .main-title {
+        font-size: 22px;
+        margin-top: 0;
+      }
+
+      .split-card {
+        padding: 12px 14px;
+        gap: 12px;
+        border-radius: 14px;
+      }
+
+      .image-side {
+        width: 56px;
+        height: 56px;
+      }
+
+      .stars {
+        font-size: 13px;
+      }
+
+      .quote {
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      /* --- SECTION-14 FAQ --- */
+      .section-tag {
+        font-size: 22px;
+      }
+
+      .faq-q {
+        font-size: 16px;
+        padding: 12px 14px;
+      }
+
+      .faq-a {
+        font-size: 15px;
+      }
+
+      .cta-btn {
+        font-size: 16px;
+        padding: 14px;
+      }
+
+      /* --- STICKY CTA --- */
+      .sticky-cta {
+        padding: 8px 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bar">
+    <div class="logo">SLIMAX</div>
+    <a href="#orderForm" class="button">Buy Now</a>
+  </div>
+
+  <section class="sec">
+    <img src="images/banner.avif" class="images" height="700" width="721" fetchpriority="high"
+      decoding="async" alt="">
+  </section>
+
+  <!-- section-2 -->
+  <section class="sec">
+    <div class="section-product reveal">
+      <div class="sec-eyebrow"
+        style="text-align: center; margin-top:20px; margin-bottom: 40px; font-size: 32px; color: var(--primary); font-weight: 800;">
+        Product Introduction</div>
+      <div class="product-img-wrap">
+        <img class="product-img" src="images/product.avif" width="300" height="300" alt="SLIMAX product"
+          loading="lazy" draggable="true">
+        <div class="product-ring"></div>
+      </div>
+      <div class="product-name">अब घबराने की ज़रूरत नहीं…</div>
+      <p class="product-tagline">👉 प्रस्तुत है — 100% Ayurvedic Fat Control Formula- <strong
+          style="color: var(--primary); font-size: 32px;"><br> SLIMAX <br></strong>
+        जो सिर्फ़ वज़न कम नहीं करता…
+        बल्कि शरीर को अंदर से detox करके fat को जड़ से ख़त्म करने में मदद करता है।</p>
+      <div class="product-badges">
+        <span class="pbadge">✔ Gym के बिना</span>
+        <span class="pbadge">✔ Strict diet के बिना</span>
+        <span class="pbadge">✔ घर बैठे natural fat loss</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section-3 -->
+  <section class="sec">
+    <div class="section-how reveal">
+      <h2 class="sec-title">यह कैसे काम करता है</h2>
+
+      <div class="steps-wrap">
+
+        <div class="step">
+          <div class="step-media">
+            <div class="step-num">1</div>
+            <img class="step-icon-img" src="images/sect-3-1stimg.avif" width="132" height="132" alt="Step 1"
+              loading="lazy">
+          </div>
+          <div class="step-body">
+            <div class="step-title">🧹 Detox Process</div>
+            <p class="step-desc">✔ सबसे पहले शरीर में जमा toxins को बाहर निकालता है — अंदर से सफ़ाई शुरू होती है</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-media">
+            <div class="step-num">2</div>
+            <img class="step-icon-img" src="images/sect-3-2ndimg.avif" width="132" height="132" alt="Step 2"
+              loading="lazy">
+          </div>
+          <div class="step-body">
+            <div class="step-title">⚡ Metabolism Boost</div>
+            <p class="step-desc">✔ फिर metabolism को तेज़ करता है — शरीर ज़्यादा calories burn करने लगता है</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-media">
+            <div class="step-num">3</div>
+            <img class="step-icon-img" src="images/sect-3-3rdimg.avif" width="132" height="132" alt="Step 3"
+              loading="lazy">
+          </div>
+          <div class="step-body">
+            <div class="step-title">🔥 Fat Burning Activation</div>
+            <p class="step-desc">✔ fat burning process को activate करता है और पुराना जमा हुआ fat धीरे-धीरे melt करता है</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-media">
+            <div class="step-num">4</div>
+            <img class="step-icon-img" src="images/sect-3-4thimg.avif" width="132" height="132" alt="Step 4"
+              loading="lazy">
+          </div>
+          <div class="step-body">
+            <div class="step-title">✨ Energy & Transformation</div>
+            <p class="step-desc">✔ साथ ही energy level बढ़ाता है और शरीर को अंदर से transform करता है</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- section-4 -->
+  <section class="sec">
+    <div class="pain-wrapper">
+      <div class="pain-title">
+        <h2><span>मुख्य घटक</span></h2>
+      </div>
+
+      <div class="item-stack">
+
+        <div class="item-row">
+          <div class="item-img">
+            <img src="images/Guggul.avif" width="90" height="90" loading="lazy" alt="Guggul">
+          </div>
+          <div class="item-content">
+            <p><span>गुग्गुल</span><br>fat breakdown में मदद करता है</p>
+          </div>
+        </div>
+
+        <div class="item-row">
+          <div class="item-img">
+            <img src="images/triphala.avif" width="90" height="90" loading="lazy" alt="Triphala">
+          </div>
+          <div class="item-content">
+            <p><span>त्रिफला</span><br>digestion improve करता है</p>
+          </div>
+        </div>
+
+        <div class="item-row">
+          <div class="item-img">
+            <img src="images/tea.avif" width="90" height="90" loading="lazy" alt="Green Tea">
+          </div>
+          <div class="item-content">
+            <p><span>ग्रीन टी एक्सट्रैक्ट</span> <br>metabolism boost करता है</p>
+          </div>
+        </div>
+
+        <div class="item-row">
+          <div class="item-img">
+            <img src="images/pipli.avif" width="90" height="90" loading="lazy" alt="Pippali">
+          </div>
+          <div class="item-content">
+            <p><span>पिपली</span><br>fat जमा होने से रोकता है</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section-7 -->
+  <section class="sec">
+    <div class="section-compare reveal">
+      <h2 class="sec-title">OTHER VS SLIMAX</h2>
+
+      <div class="compare-table">
+        <div class="compare-header">
+          <div class="compare-col-head grey">विशेषता</div>
+          <div class="compare-col-head gold">हमारा Formula</div>
+          <div class="compare-col-head grey">दूसरे Products</div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">Temporary Weight Loss</div>
+          <div class="compare-cell gold-col"><span class="tick">✘</span></div>
+          <div class="compare-cell"><span class="cross">✔</span></div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">Root Cause पर काम</div>
+          <div class="compare-cell gold-col"><span class="tick">✔</span></div>
+          <div class="compare-cell"><span class="cross">✘</span></div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">Side Effects का ख़तरा</div>
+          <div class="compare-cell gold-col"><span class="tick">✘</span></div>
+          <div class="compare-cell"><span class="cross">✔</span></div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">100% Safe</div>
+          <div class="compare-cell gold-col"><span class="tick">✔</span></div>
+          <div class="compare-cell"><span class="cross">✘</span></div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">Weight वापस बढ़ जाता है</div>
+          <div class="compare-cell gold-col"><span class="tick">✘</span></div>
+          <div class="compare-cell"><span class="cross">✔</span></div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">Long-term Control</div>
+          <div class="compare-cell gold-col"><span class="tick">✔</span></div>
+          <div class="compare-cell"><span class="cross">✘</span></div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">Chemical Based</div>
+          <div class="compare-cell gold-col"><span class="tick">✘</span></div>
+          <div class="compare-cell"><span class="cross">✔</span></div>
+        </div>
+
+        <div class="compare-row">
+          <div class="compare-cell feature">Pure Ayurvedic</div>
+          <div class="compare-cell gold-col"><span class="tick">✔</span></div>
+          <div class="compare-cell"><span class="cross">✘</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- section-8 -->
+  <section class="sec">
+    <div class="usage-section">
+
+      <div class="title-area">
+        <h2>कैसे <span>इस्तेमाल करें</span></h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="portal-item">
+        <div class="portal-num">01</div>
+        <div class="portal-content">
+          <h4>समय</h4>
+          <p>रोज़ <b>2 बार</b>, खाने के बाद <b>गुनगुने पानी</b> के साथ लें</p>
+        </div>
+      </div>
+
+      <div class="portal-item">
+        <div class="portal-num">02</div>
+        <div class="portal-content">
+          <h4>नियमितता</h4>
+          <p>बेहतर result के लिए <b>1–3 महीने</b> तक नियमित इस्तेमाल करें</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section-10 -->
+  <section class="sec">
+    <div class="ofr-sec reveal">
+
+      <h2 class="ofr-title">आज का Special Offer</h2>
+
+      <div class="ofr-discount-wrap">
+        <span class="ofr-discount-badge">
+          <i class="fa-solid fa-tag ofr-tag-icon"></i>
+          <span>
+            50% OFF
+            <span class="ofr-tag-sub">LIMITED TIME OFFER</span>
+          </span>
+        </span>
+      </div>
+
+      <div class="ofr-count-wrap">
+        <div class="ofr-count-label"><i class="fa-solid fa-hourglass-half"></i> यह offer सिर्फ़ आज के लिए — Timer देखें:</div>
+        <div class="ofr-count">
+          <div class="ofr-block"><span class="ofr-num" id="ch">00</span><span class="ofr-lbl">घंटे</span></div>
+          <div class="ofr-block"><span class="ofr-num" id="cm">00</span><span class="ofr-lbl">मिनट</span></div>
+          <div class="ofr-block"><span class="ofr-num" id="cs">00</span><span class="ofr-lbl">सेकंड</span></div>
+        </div>
+      </div>
+
+      <div class="ofr-img-box">
+        <img src="images/product.avif" alt="Product" loading="lazy" width="300" height="300">
+      </div>
+
+      <div class="ofr-perks">
+        <div class="ofr-perk">
+          <span class="ofr-icon-circle"><i class="fa-solid fa-truck-fast"></i></span>
+          Free Delivery
+        </div>
+        <div class="ofr-perk">
+          <span class="ofr-icon-circle"><i class="fa-solid fa-money-bill-wave"></i></span>
+          Cash on Delivery
+        </div>
+        <div class="ofr-perk">
+          <span class="ofr-icon-circle"><i class="fa-solid fa-lock"></i></span>
+          Secure Order
+        </div>
+        <div class="ofr-perk">
+          <span class="ofr-icon-circle"><i class="fa-solid fa-box-open"></i></span>
+          Same Day Ship
+        </div>
+      </div>
+
+      <a href="#orderForm" class="ofr-btn"><i class="fa-solid fa-fire"></i> अभी Order करें — Free Delivery पाएं!</a>
+      <p class="ofr-sub"><i class="fa-solid fa-triangle-exclamation"></i> Stock सीमित है — अभी order करें, देर न करें</p>
+
+    </div>
+
+  </section>
+
+  <style>
+    .slimax-sheet-fallback {
+      max-width: 450px; width: 100%; margin: 18px auto 0; padding: 24px 20px;
+      background: #f4fbf8; border: 2px solid #e65100; border-radius: 16px;
+      color: #072e22; box-shadow: 0 12px 30px rgba(0,0,0,.2);
+    }
+    .slimax-sheet-fallback h2 { text-align:center; margin-bottom:8px; font-size:22px; }
+    .slimax-sheet-fallback p { text-align:center; margin-bottom:16px; }
+    .slimax-sheet-fallback h2, .slimax-sheet-fallback p { display:none; }
+    .slimax-sheet-fallback label { display:block; font-weight:700; margin:12px 0 6px; }
+    .slimax-sheet-fallback input,
+    .slimax-sheet-fallback textarea {
+      width:100%; padding:13px; border:1px solid #9fdac4; border-radius:9px;
+      font:inherit; background:#fff; color:#222; box-sizing:border-box;
+    }
+    .slimax-sheet-fallback textarea {
+      min-height:90px; resize:vertical; line-height:1.45;
+    }
+    .slimax-sheet-fallback input:invalid,
+    .slimax-sheet-fallback textarea:invalid {
+      border-color:#dc3545; box-shadow:0 0 0 2px rgba(220,53,69,.12);
+    }
+    .slimax-sheet-fallback .slimax-invalid {
+      border-color:#dc3545 !important; box-shadow:0 0 0 2px rgba(220,53,69,.12) !important;
+    }
+    .slimax-sheet-fallback button {
+      width:100%; margin-top:18px; padding:14px; border:0; border-radius:10px;
+      background:#e65100; color:#fff; font-size:17px; font-weight:700; cursor:pointer;
+    }
+    .slimax-sheet-fallback button:disabled { opacity:.65; cursor:wait; }
+    .slimax-spinner {
+      display:inline-block; width:16px; height:16px; margin-right:8px;
+      vertical-align:-3px; border:2px solid rgba(255,255,255,.45);
+      border-top-color:#fff; border-radius:50%; animation:slimaxSpin .7s linear infinite;
+    }
+    @keyframes slimaxSpin { to { transform:rotate(360deg); } }
+    #slimaxSheetMessage { margin:10px 0 0; font-size:13px; color:#dc3545; }
+  </style>
+
+  <!-- section-11 -->
+  <section class="sec order-band" id="orderForm">
+    <!-- AdyOps Form: Slimax Powder -->
+    <section class="adyops-form-section" style="width:100%;max-width:760px;margin:0 auto;">
+      <div class="adyos-form" data-form="slimax-powder-v4-copy"></div>
+    </section>
+    <script id="adyopsEmbedScript" src="https://app.adyops.com/embed.js" data-form="slimax-powder-v4-copy" data-workspace="slimax" async onerror="showSlimaxSheetFallback()"></script>
+    <!-- End AdyOps Form -->
+
+    <!-- Google Sheet backup form: shown only if AdyOps does not render -->
+    <div id="slimaxSheetFallback" class="slimax-sheet-fallback" style="display:none;">
+      <h2>ऑर्डर करने के लिए विवरण भरें</h2>
+      <p>AdyOps फ़ॉर्म उपलब्ध नहीं है। कृपया नीचे दिया गया विवरण भरें।</p>
+      <form id="slimaxSheetForm" novalidate>
+        <label for="slimaxCustomerName">आपका नाम</label>
+        <input id="slimaxCustomerName" name="name" type="text" placeholder="आपका पूरा नाम" minlength="2" required>
+        <label for="slimaxCustomerPhone">मोबाइल नंबर</label>
+        <input id="slimaxCustomerPhone" name="phone" type="tel" inputmode="numeric" placeholder="10 अंकों का मोबाइल नंबर" maxlength="10" pattern="[6-9][0-9]{9}" required>
+        <label for="slimaxCustomerAddress">पता</label>
+        <textarea id="slimaxCustomerAddress" name="address" placeholder="प्लॉट / मकान नंबर सहित पूरा पता" maxlength="300" rows="3" required></textarea>
+        <label for="slimaxCustomerPincode">पिन कोड</label>
+        <input id="slimaxCustomerPincode" name="pincode" type="tel" inputmode="numeric" placeholder="6 अंकों का पिन कोड दर्ज करें" maxlength="6" pattern="[0-9]{6}" required>
+        <button type="submit" id="slimaxSheetSubmit">ऑर्डर करें</button>
+        <p id="slimaxSheetMessage" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- section-12 -->
+  <section class="sec">
+    <div class="usage-section">
+
+      <div class="header-box">
+        <h2>गारंटी सेक्शन</h2>
+      </div>
+
+      <div class="timeline-path">
+
+        <div class="step-item">
+          <div class="step-node"></div>
+          <div class="card-body">
+            <div class="img-container">
+              <img src="images/safe.avif" alt="Ayurvedic" loading="lazy" width="150" height="150">
+            </div>
+            <div class="text-content">
+              <p><b>100% आयुर्वेदिक और Safe</b> गारंटी</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-node"></div>
+          <div class="card-body">
+            <div class="img-container">
+              <img src="images/no-chemical.avif" alt="Chemical Free" loading="lazy" width="150" height="150">
+            </div>
+            <div class="text-content">
+              <p>कोई <b>harmful chemical</b> नहीं है</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-node"></div>
+          <div class="card-body">
+            <div class="img-container">
+              <img src="images/no-side-effect.avif" alt="No Side Effect" loading="lazy" width="150" height="150">
+            </div>
+            <div class="text-content">
+              <p>कोई <b>side effect</b> नहीं है</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-node"></div>
+          <div class="card-body">
+            <div class="img-container">
+              <img src="images/long-term.avif" alt="Long Term Safe" loading="lazy" width="150" height="150">
+            </div>
+            <div class="text-content">
+              <p><b>long-term use</b> के लिए safe</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pro-tip">
+        शुद्ध आयुर्वेदिक जड़ी-बूटियों का भरोसा!
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section-13 -->
+  <section class="sec">
+    <div class="wrapper">
+      <h2 class="main-title">हज़ारों लोगों का भरोसा</h2>
+
+      <div class="split-card">
+        <div class="image-side">
+          <img src="images/card-1.avif" loading="lazy" alt="Customer">
+        </div>
+        <div class="content-side">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"पहले बढ़ते वजन की वजह से मेरा Confidence कम हो गया था... लेकिन अब खुद को पहले से ज़्यादा <span class="success-text">Fit, Active और Confident</span> महसूस करती हूँ।"</p>
+        </div>
+      </div>
+
+      <div class="split-card">
+        <div class="image-side">
+          <img src="images/card-2.avif" loading="lazy" alt="Customer">
+        </div>
+        <div class="content-side">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"बिना Gym जाए भी अब खुद में बदलाव महसूस करने लगी हूँ... <span class="success-text">कपड़े पहले से बेहतर Fit होते हैं</span> और अपने Look को लेकर Confidence भी पहले से बढ़ गया है।"</p>
+        </div>
+      </div>
+
+      <div class="split-card">
+        <div class="image-side">
+          <img src="images/card-3.avif" loading="lazy" alt="Customer">
+        </div>
+        <div class="content-side">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"पेट की चर्बी और Digestion की समस्या से परेशान रहती थी... लेकिन अब खुद को पहले से <span class="success-text">हल्का, Active और बेहतर</span> महसूस करने लगी हूँ।"</p>
+        </div>
+      </div>
+
+      <div class="split-card">
+        <div class="image-side">
+          <img src="images/card-4.avif" loading="lazy" alt="Customer">
+        </div>
+        <div class="content-side">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"पहले छोटी-छोटी चीज़ों में भी थकान महसूस होती थी... लेकिन अब Body <span class="success-text">पहले से ज़्यादा Active रहती है</span> और पूरे दिन Energy भी बनी रहती है।"</p>
+        </div>
+      </div>
+
+      <div class="split-card">
+        <div class="image-side">
+          <img src="images/card-5.avif" loading="lazy" alt="Customer">
+        </div>
+        <div class="content-side">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"पहले बढ़ते वजन की वजह से Confidence कम हो गया था... लेकिन अब खुद को पहले से <span class="success-text">बेहतर, Fit और Energetic</span> महसूस करता हूँ।"</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- section-14 FAQ -->
+  <section class="sec">
+    <div class="faq-section reveal" id="order">
+      <div class="section-tag">FAQ</div>
+
+      <div class="faq-item">
+        <div class="faq-q">क्या यह safe है? <span class="arrow">▼</span></div>
+        <div class="faq-a">👉 हाँ, यह 100% आयुर्वेदिक है</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">कितने दिनों में असर दिखेगा? <span class="arrow">▼</span></div>
+        <div class="faq-a">👉 7–15 दिनों में फ़र्क दिख सकता है</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">क्या diet/exercise के बिना काम करेगा? <span class="arrow">▼</span></div>
+        <div class="faq-a">👉 हाँ, लेकिन healthy lifestyle से result और बेहतर होगा</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">क्या इसके side effects हैं? <span class="arrow">▼</span></div>
+        <div class="faq-a">👉 नहीं, यह पूरी तरह से safe है</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-logo">SLIMAX</div>
+
+    <p class="footer-meta-disclaimer">
+      यह पेज Facebook या Meta द्वारा बनाया या समर्थित नहीं है। Facebook, Meta Platforms, Inc. का ट्रेडमार्क है।
+    </p>
+
+    <div class="footer-links">
+      <button type="button" class="footer-link-btn" onclick="openPolicy('privacy')">गोपनीयता नीति</button>
+      <span class="footer-sep">|</span>
+      <button type="button" class="footer-link-btn" onclick="openPolicy('terms')">नियम और शर्तें</button>
+      <span class="footer-sep">|</span>
+      <button type="button" class="footer-link-btn" onclick="openPolicy('refund')">रिफ़ंड और रद्दीकरण</button>
+    </div>
+
+    <p class="footer-copy">© 2026 SLIMAX. सर्वाधिकार सुरक्षित।</p>
+  </footer>
+
+  <!-- POLICY MODALS -->
+  <div class="policy-overlay" id="policyOverlay" onclick="closePolicyOnOverlay(event)">
+    <div class="policy-modal">
+      <div class="policy-modal-head">
+        <h3 id="policyTitle">Policy</h3>
+        <button type="button" class="policy-modal-close" onclick="closePolicy()">✕</button>
+      </div>
+      <div class="policy-modal-body" id="policyBody"></div>
+    </div>
+  </div>
+
+  <script>
+    var policyContent = {
+      privacy: {
+        title: "Privacy Policy",
+        html: `
+      <p>हम (SLIMAX) आपकी privacy का सम्मान करते हैं। यह Policy बताती है कि हम आपका डेटा कैसे collect, use और protect करते हैं।</p>
+      <h4>1. हम कौन-सी जानकारी लेते हैं</h4>
+      <p>Order form भरते समय आपका नाम, मोबाइल नंबर, पता और पिन कोड collect किया जाता है।</p>
+      <h4>2. उपयोग</h4>
+      <ul>
+        <li>Order process और delivery के लिए</li>
+        <li>Order से जुड़े communication के लिए</li>
+        <li>Customer support के लिए</li>
+      </ul>
+      <h4>3. डेटा सुरक्षा</h4>
+      <p>आपकी जानकारी सुरक्षित रूप से store की जाती है और किसी भी तीसरे पक्ष को बेची नहीं जाती है, सिवाय delivery partner को order fulfill करने के लिए।</p>
+      <h4>4. संपर्क</h4>
+      <p>Privacy से जुड़े किसी भी प्रश्न के लिए order form में दिए गए नंबर पर संपर्क करें।</p>
+    `
+      },
+      terms: {
+        title: "Terms & Conditions",
+        html: `
+      <p>इस website का उपयोग करके आप नीचे दिए गए नियमों से सहमत होते हैं।</p>
+      <h4>1. Product Information</h4>
+      <p>SLIMAX एक Ayurvedic support product है। परिणाम व्यक्ति के अनुसार अलग-अलग हो सकते हैं, और यह किसी बीमारी के इलाज का विकल्प नहीं है।</p>
+      <h4>2. Order</h4>
+      <p>Order confirm करने के बाद, delivery timeline location के अनुसार बदल सकती है।</p>
+      <h4>3. Price</h4>
+      <p>Website पर दिखाए गए price और offers समय-समय पर बदल सकते हैं।</p>
+      <h4>4. ज़िम्मेदारी</h4>
+      <p>Product use करने से पहले, विशेष रूप से pregnancy, breastfeeding या कोई medical condition होने पर, डॉक्टर की सलाह ज़रूर लें।</p>
+    `
+      },
+      refund: {
+        title: "Refund & Cancellation Policy",
+        html: `
+      <h4>1. Order Cancellation</h4>
+      <p>Order ship होने से पहले cancel किया जा सकता है। Cancellation के लिए order form में दिए गए contact number पर संपर्क करें।</p>
+      <h4>2. Refund</h4>
+      <p>Damaged या wrong product मिलने पर, delivery के 24-48 घंटे के भीतर report करने पर replacement या refund process किया जाएगा।</p>
+      <h4>3. Refund Timeline</h4>
+      <p>Approved refund 5-7 business days में original payment method में process किया जाता है।</p>
+      <h4>4. Non-Returnable</h4>
+      <p>Health और hygiene कारणों से, खोला गया/इस्तेमाल किया गया product return नहीं किया जा सकता, सिवाय इसके कि वह damaged या defective हो।</p>
+    `
+      }
+    };
+
+    function openPolicy(key) {
+      var data = policyContent[key];
+      if (!data) return;
+      document.getElementById('policyTitle').textContent = data.title;
+      document.getElementById('policyBody').innerHTML = data.html;
+      document.getElementById('policyOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePolicy() {
+      document.getElementById('policyOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function closePolicyOnOverlay(e) {
+      if (e.target.id === 'policyOverlay') closePolicy();
+    }
+  </script>
+
+  <!-- STICKY CTA -->
+  <div class="sticky-cta" id="stickyCta">
+    <div class="sticky-price">
+      <div class="sticky-price-top">
+        <span class="sticky-offer-popup">🏷️ 50% OFF</span>
+      </div>
+
+      <div class="sticky-price-amt">
+        <span class="sticky-price-strike">₹2999</span>
+        <strong>₹1499/-</strong>
+      </div>
+    </div>
+
+    <a href="#orderForm" class="cta-btn">
+      Order करें
+      <span class="cta-arrow">→</span>
+    </a>
+  </div>
+
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-q').forEach(function (q) {
+      q.addEventListener('click', function () {
+        var item = q.closest('.faq-item');
+        var isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function (i) { i.classList.remove('open') });
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+
+    // Scroll Reveal
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: .12 });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+
+    // Sticky CTA Hide Logic
+    (function () {
+      var sc = document.getElementById('stickyCta');
+      var band = document.querySelector('.order-band');
+      var formInView = false;
+      var ticking = false;
+      var isHidden = false;
+
+      if (band && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          formInView = entries[0].isIntersecting;
+          scheduleUpdate();
+        }, { threshold: 0.2 }).observe(band);
+      }
+
+      function update() {
+        ticking = false;
+        var nearBottom = (window.innerHeight + window.scrollY) >=
+          document.documentElement.scrollHeight - 80;
+        var shouldHide = nearBottom || formInView;
+        if (shouldHide !== isHidden) {
+          isHidden = shouldHide;
+          sc.classList.toggle('is-hidden', shouldHide);
+        }
+      }
+
+      function scheduleUpdate() {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(update);
+        }
+      }
+
+      window.addEventListener('scroll', scheduleUpdate, { passive: true });
+      update();
+    })();
+
+    // Countdown Timer
+    (function () {
+      var end = new Date();
+      end.setHours(end.getHours() + 5, end.getMinutes() + 47, end.getSeconds() + 30);
+      function tick() {
+        var now = new Date(), diff = Math.max(0, end - now);
+        var h = Math.floor(diff / 3600000), m = Math.floor((diff % 3600000) / 60000), s = Math.floor((diff % 60000) / 1000);
+        document.getElementById('ch').textContent = String(h).padStart(2, '0');
+        document.getElementById('cm').textContent = String(m).padStart(2, '0');
+        document.getElementById('cs').textContent = String(s).padStart(2, '0');
+        if (diff > 0) setTimeout(tick, 1000);
+      }
+      tick();
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var fallbackShown = false;
+      var adyopsRendered = false;
+      var mount = document.querySelector('.adyos-form[data-form="slimax-powder-v4-copy"]');
+      var fallback = document.getElementById('slimaxSheetFallback');
+
+      function hideSlimaxSheetFallback() {
+        if (!fallback) return;
+        fallbackShown = false;
+        fallback.style.display = 'none';
+      }
+
+      window.showSlimaxSheetFallback = function () {
+        if (adyopsRendered || fallbackShown || !fallback) return;
+        fallbackShown = true;
+        fallback.style.display = 'block';
+      };
+
+      function adyopsHasRendered() {
+        if (!mount) return false;
+        return !!mount.querySelector('iframe, form, input, button, select, textarea, [data-adyops-form]');
+      }
+
+      function handleAdyopsRendered() {
+        if (!adyopsHasRendered()) return false;
+        adyopsRendered = true;
+        hideSlimaxSheetFallback();
+        return true;
+      }
+
+      // If the embed script loads but fails to render a usable form, show backup.
+      var observer = new MutationObserver(function () {
+        if (handleAdyopsRendered()) {
+          observer.disconnect();
+          clearTimeout(renderCheck);
+        }
+      });
+      if (mount) observer.observe(mount, { childList: true, subtree: true });
+
+      var renderCheck = setTimeout(function () {
+        if (!handleAdyopsRendered()) window.showSlimaxSheetFallback();
+        if (observer) observer.disconnect();
+      }, 5000);
+
+      var embedScript = document.getElementById('adyopsEmbedScript');
+      if (embedScript) embedScript.addEventListener('error', window.showSlimaxSheetFallback);
+
+      var backupForm = document.getElementById('slimaxSheetForm');
+      if (!backupForm) return;
+
+      var backupName = document.getElementById('slimaxCustomerName');
+      var backupPhone = document.getElementById('slimaxCustomerPhone');
+      var backupAddress = document.getElementById('slimaxCustomerAddress');
+      var backupPincode = document.getElementById('slimaxCustomerPincode');
+      backupName.setAttribute('pattern', '[A-Za-z]+(?:[ ][A-Za-z]+)*');
+      backupPhone.setAttribute('pattern', '[0-9]{10}');
+      backupPhone.setAttribute('maxlength', '10');
+      backupName.addEventListener('input', function () {
+        this.value = this.value.replace(/[^A-Za-z ]/g, '').replace(/\s+/g, ' ');
+      });
+      backupPhone.addEventListener('input', function () {
+        this.value = this.value.replace(/\D/g, '').slice(0, 10);
+      });
+      backupPincode.addEventListener('input', function () {
+        this.value = this.value.replace(/\D/g, '').slice(0, 6);
+      });
+
+      backupForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var name = document.getElementById('slimaxCustomerName').value.trim().replace(/\s+/g, ' ');
+        var phone = document.getElementById('slimaxCustomerPhone').value;
+        var address = backupAddress.value.trim().replace(/\s+/g, ' ');
+        var pincode = backupPincode.value.trim();
+        var button = document.getElementById('slimaxSheetSubmit');
+        var message = document.getElementById('slimaxSheetMessage');
+        [backupName, backupPhone, backupAddress, backupPincode].forEach(function (field) {
+          field.classList.remove('slimax-invalid');
+        });
+
+        if (!/^[A-Za-z]+(?: [A-Za-z]+)*$/.test(name) || !/^\d{10}$/.test(phone) || !address || !/\d/.test(address) || !/^\d{6}$/.test(pincode)) {
+          if (!/^[A-Za-z]+(?: [A-Za-z]+)*$/.test(name)) backupName.classList.add('slimax-invalid');
+          if (!/^\d{10}$/.test(phone)) backupPhone.classList.add('slimax-invalid');
+          if (!address || !/\d/.test(address)) backupAddress.classList.add('slimax-invalid');
+          if (!/^\d{6}$/.test(pincode)) backupPincode.classList.add('slimax-invalid');
+          message.textContent = 'कृपया नाम, मोबाइल नंबर, प्लॉट / मकान नंबर के साथ पूरा पता और 6 अंकों का पिन कोड दर्ज करें।';
+          return;
+        }
+
+        button.disabled = true;
+        button.innerHTML = '<span class="slimax-spinner" aria-hidden="true"></span>भेजा जा रहा है...';
+        message.textContent = 'आपका ऑर्डर भेजा जा रहा है...';
+
+        var payload = new URLSearchParams();
+        payload.append('name', name);
+        payload.append('phone', phone);
+        payload.append('product', 'Slimax Powder');
+        payload.append('address', address);
+        payload.append('pincode', pincode);
+        payload.append('page_url', window.location.href);
+
+        // Capture Meta Ads UTM parameters from the landing-page URL.
+        var utmParams = new URLSearchParams(window.location.search);
+        var utmFields = [
+          'utm_source',
+          'utm_medium',
+          'utm_campaign',
+          'utm_campaign_id',
+          'utm_adset',
+          'utm_adset_id',
+          'utm_ad',
+          'utm_ad_id',
+          'utm_content',
+          'utm_term',
+          'utm_placement',
+          'device_platform'
+        ];
+
+        utmFields.forEach(function (field) {
+          payload.append(field, utmParams.get(field) || '');
+        });
+
+        fetch('https://script.google.com/macros/s/AKfycbzJAlhjTUea48v4-yevb1plIzF5lRkcz9FnFoOIebItVoze_hzXJ4CGEiVI4d68SrD00A/exec', {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: payload.toString()
+        }).then(function () {
+          window.location.href = './Thankyou.html';
+        }).catch(function (error) {
+          console.error('Google Sheet backup submission failed:', error);
+          message.textContent = 'सबमिशन भेजा नहीं जा सका। कृपया फिर से प्रयास करें।';
+          button.disabled = false;
+          button.textContent = 'ऑर्डर करें';
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
